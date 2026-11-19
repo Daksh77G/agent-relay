@@ -1,3 +1,4 @@
+import ModelRunner from './ModelRunner'
 import { useState } from 'react'
 import './App.css'
 
@@ -361,6 +362,7 @@ function App() {
             </ul>
           )}
         </section>
+        <ModelRunner />
       </main>
     </div>
   )
